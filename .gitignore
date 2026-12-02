@@ -1,0 +1,16 @@
+# Dependencies (reinstall with npm install)
+node_modules/
+
+# Secrets: database password, JWT secret, API keys
+.env
+
+# Build output
+dist/
+build/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+cookies.txt
+jar.txt

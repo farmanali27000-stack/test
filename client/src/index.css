@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+
+@theme {
+
+  --color-maroon: #800000;
+
+  --color-maroon-deep: #3f060d; 
+  --color-maroon-text: #6b0f1a;
+  --color-cream: #fbf7f0; 
+  --color-terracotta: #b5483a; 
+  --color-sand: #f3e6da; 
+
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-maroon-deep);
+  outline-offset: 2px;
+}
